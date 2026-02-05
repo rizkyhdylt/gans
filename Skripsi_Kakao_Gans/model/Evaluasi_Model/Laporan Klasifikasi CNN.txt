@@ -1,0 +1,13 @@
+Laporan Klasifikasi (CNN Biasa):
+------------------------------------------------------------
+               precision    recall  f1-score   support
+
+Black_Pod_Rot       0.91      0.43      0.59        23
+  Bukan_Kakau       0.87      1.00      0.93        20
+      Monilia       1.00      1.00      1.00        18
+    Pod_Borer       0.73      0.92      0.81        26
+        Sehat       0.64      0.70      0.67        20
+
+     accuracy                           0.80       107
+    macro avg       0.83      0.81      0.80       107
+ weighted avg       0.82      0.80      0.79       107
